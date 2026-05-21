@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Willow Creek Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container header-grid">
+        <a class="brand" href="#home">Willow Creek Library</a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#catalog">Catalog</a>
+          <a href="#programs">Programs</a>
+          <a href="#visit">Visit</a>
+        </nav>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          Menu
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <a href="#home">Home</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#programs">Programs</a>
+        <a href="#visit">Visit</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Community. Learning. Discovery.</p>
+            <h1>Welcome to Willow Creek Library</h1>
+            <p class="intro">
+              Explore new stories, join free events, and find a calm place to
+              read, learn, and connect.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#catalog">Browse the Catalog</a>
+              <a class="button secondary" href="#visit">Visit Us</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="card-highlight">Open Daily</div>
+            <div class="card-content">
+              <h2>Library at a glance</h2>
+              <ul>
+                <li><strong>30,000+</strong> books & media</li>
+                <li><strong>Free Wi-Fi</strong> and study rooms</li>
+                <li><strong>Community events</strong> for all ages</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features container" id="catalog">
+        <div class="section-intro">
+          <p class="eyebrow">Featured Collections</p>
+          <h2>Find your next great read</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="feature-card">
+            <h3>New Releases</h3>
+            <p>
+              Stay ahead with the latest fiction, nonfiction, and children’s
+              books fresh off the shelves.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Digital Library</h3>
+            <p>
+              Borrow e-books, audiobooks, and online magazines from home with
+              your library card.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Local History</h3>
+            <p>
+              Discover archives, maps, and stories from the Willow Creek
+              community.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-panel">
+        <div class="container split-grid" id="programs">
+          <div class="panel-left">
+            <p class="eyebrow">Programs</p>
+            <h2>Events that inspire curiosity</h2>
+            <p>
+              From story time for kids to writing workshops and book clubs, our
+              calendar is full of free programs for every age.
+            </p>
+            <ul>
+              <li>Children’s Story Time</li>
+              <li>Author Talks & Workshops</li>
+              <li>Homework Help & Tech Sessions</li>
+            </ul>
+          </div>
+          <div class="panel-right">
+            <div class="info-card">
+              <h3>Upcoming Highlights</h3>
+              <p><strong>Saturday Book Club</strong> — 10:30 AM</p>
+              <p><strong>Teen Coding Lab</strong> — Wednesday, 4:00 PM</p>
+              <p><strong>Local History Tour</strong> — Next Friday</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit container" id="visit">
+        <div class="section-intro">
+          <p class="eyebrow">Visit & Connect</p>
+          <h2>Your neighborhood library</h2>
+        </div>
+        <div class="visit-grid">
+          <div>
+            <h3>Address</h3>
+            <p>415 Willow Creek Ave, Willow Creek, CA 95000</p>
+          </div>
+          <div>
+            <h3>Hours</h3>
+            <p>Mon–Fri: 9am – 8pm</p>
+            <p>Sat: 10am – 5pm</p>
+            <p>Sun: 12pm – 4pm</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>Email: hello@willowcreeklibrary.org</p>
+            <p>Phone: (555) 123-9876</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <p>&copy; 2026 Willow Creek Library</p>
+        <p>Designed for welcoming discovery and community.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = mobileMenu.hasAttribute("hidden") === false;
+        mobileMenu.toggleAttribute("hidden");
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+      });
+    </script>
+  </body>
+</html>
